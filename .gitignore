@@ -1,0 +1,11 @@
+target/
+.idea/
+.vscode/
+*.iml
+
+# Terraform
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.*
+infra/crash.log
+infra/*.tfvars.secret
